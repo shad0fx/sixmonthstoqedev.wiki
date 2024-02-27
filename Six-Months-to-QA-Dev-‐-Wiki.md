@@ -3,7 +3,7 @@ Greetings adventurer... well sort of.
 The goal of the 6 months to a developer is to progress from Manual Tester to QA Automation or Front-End Developer. 
 This roadmap and progress are based on blogs, YouTube videos, and other roadmap resources. 
 ***
-###Design Update 
+### Design Update 
 * To parallel my QA experience with my Dev experience I have added a challenge to myself with the exercises that I find in the courses I take or projects that I do. 
 * I will do a ReadMe file explaining the exercise. In this file, I will list what the assignment was and what they requested. A requirement gathering info page of sorts. Similar to how a project manager would get a request from a customer, client, or higher-up manager. This page will be simple and contain a section describing the purpose, the customer requirements, features, and scope. Any details needed such as data, links, or connections will be presented here. 
 * For courses I will keep the requirements of the course but modify them so they are not a direct copy of what was in the course. For example, the assignment could call for an ordered list of requirements for preparing a meal. When I write the requirements for the read me file that I will develop the practice exercise off of I would change the ordered list to something step by step to washing your hands. Something that fits the exercise and is different from the original exercise in the course. 
