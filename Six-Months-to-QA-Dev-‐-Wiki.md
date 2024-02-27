@@ -9,18 +9,18 @@ This roadmap and progress are based on blogs, YouTube videos, and other roadmap 
 * For courses I will keep the requirements of the course but modify them so they are not a direct copy of what was in the course. For example, the assignment could call for an ordered list of requirements for preparing a meal. When I write the requirements for the read me file that I will develop the practice exercise off of I would change the ordered list to something step by step to washing your hands. Something that fits the exercise and is different from the original exercise in the course. 
 * Depending on the size and scale of the exercise I will either include a section for QA Test Cases in the project ReadMe file OR include a second QA-only file. This file will contain test cases or test plans necessary for the project. This will allow me to keep practicing writing test cases, and writing test plans. To become better at those skills. 
 ***
-## Where I am starting.
-over 9 years of Manual Testing experience. 
-I can understand code and how it works but I'm not fluent in it. 
-I have surface-level automation experience. 
+### Where I am starting.
+* over 9 years of Manual Testing experience. 
+* I can understand code and how it works but I'm not fluent in it. 
+* I have surface-level automation experience. 
 
-## Where I'd like to be.
-Quality Assurance Engineer / Full Stack Developer
-Interactive Fiction Writer 
-Retire as a published TTRPG author, and own a game store
+### Where I'd like to be.
+* Quality Assurance Engineer / Full Stack Developer
+* Interactive Fiction Writer 
+* Retire as a published TTRPG author, and own a game store
 
-## Extras that would be nice
-Video game narrative or quest designer. 
+### Extras that would be nice
+* Video game narrative or quest designer. 
 
 ***
 ## Resources
