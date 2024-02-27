@@ -2,16 +2,25 @@ Greetings adventurer... well sort of.
 
 The goal of the 6 months to a developer is to progress from Manual Tester to QA Automation or Front-End Developer. 
 This roadmap and progress are based on blogs, YouTube videos, and other roadmap resources. 
-
+***
+Design Update 
+To parallel my QA experience with my Dev experience I have added a challenge to myself with the exercises that I find in the courses I take or projects that I do. 
+I will do a ReadMe file explaining the exercise. In this file, I will list what the assignment was and what they requested. A requirement gathering info page of sorts. Similar to how a project manager would get a request from a customer, client, or higher-up manager. This page will be simple and contain a section describing the purpose, the customer requirements, features, and scope. Any details needed such as data, links, or connections will be presented here. 
+For courses I will keep the requirements of the course but modify them so they are not a direct copy of what was in the course. For example the assignment could call for requirements of an ordered list for how to prepare a meal. When I write the requirements for the read me file that I will develop the practice exercise off of I would change the ordered list to something step by step to washing your hands. Something that fits the exercise and is different from the original exercise in the course. 
+Depending on the size and scale of the exercise I will either include a section for QA Test Cases in the project ReadMe file OR include a second QA-only file. This file will contain test cases or test plans necessary for the project. This will allow me to keep practicing writing test cases, writing test plans, and become better at those skills. 
 ***
 ## Where I am starting.
 over 9 years of Manual Testing experience. 
 I can understand code and how it works but I'm not fluent in it. 
-surface-level automation experience. 
+I have surface-level automation experience. 
 
 ## Where I'd like to be.
 Quality Assurance Engineer / Full Stack Developer
 Interactive Fiction Writer 
+Retire as a published TTRPG author, and owning a game store
+
+## Extras that would be nice
+Video game narrative or quest designer. 
 
 ***
 ## Resources
@@ -49,3 +58,5 @@ Game Jams
 ## Progress
 Week 1 -
 HTML & CSS Bootcamp 2024 Edition - Udemy Course - Status: In Progress
+- Exercise: Board Game Demonstration Exercise Page and ReadMe Added.
+- Exercise: Tabletop Event Registration Exercise Page and ReadMe Added.
