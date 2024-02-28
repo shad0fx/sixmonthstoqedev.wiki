@@ -60,3 +60,4 @@ Week 1 -
 HTML & CSS Bootcamp 2024 Edition - Udemy Course - Status: In Progress
 - Exercise: Board Game Demonstration Exercise Page and ReadMe Added.
 - Exercise: Tabletop Event Registration Exercise Page and ReadMe Added.
+- Exercise: Board Game Event Page Exercise Page and ReadMe Added.
