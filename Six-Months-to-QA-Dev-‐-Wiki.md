@@ -6,8 +6,8 @@ This roadmap and progress are based on blogs, YouTube videos, and other roadmap 
 ### Design Update 
 * To parallel my QA experience with my Dev experience I have added a challenge to myself with the exercises that I find in the courses I take or projects that I do. 
 * I will do a ReadMe file explaining the exercise. In this file, I will list what the assignment was and what they requested. A requirement gathering info page of sorts. Similar to how a project manager would get a request from a customer, client, or higher-up manager. This page will be simple and contain a section describing the purpose, the customer requirements, features, and scope. Any details needed such as data, links, or connections will be presented here. 
-* For courses I will keep the requirements of the course but modify them so they are not a direct copy of what was in the course. For example, the assignment could call for an ordered list of requirements for preparing a meal. When I write the requirements for the read me file that I will develop the practice exercise off of I would change the ordered list to something step by step to washing your hands. Something that fits the exercise and is different from the original exercise in the course. 
-* Depending on the size and scale of the exercise I will either include a section for QA Test Cases in the project ReadMe file OR include a second QA-only file. This file will contain test cases or test plans necessary for the project. This will allow me to keep practicing writing test cases, and writing test plans. To become better at those skills. 
+* For courses I will keep the requirements of the course but modify them so they are not a direct copy of what was in the course. For example, the assignment could call for an ordered list of requirements for preparing a meal. When I write the requirements for the readme file that I will develop the practice exercise off of I would change the ordered list to something step by step to washing your hands. Something that fits the exercise and is different from the original exercise in the course. 
+* Depending on the size and scale of the exercise I will either include a section for QA Test Cases in the project ReadMe file OR include a second QA-only file. This file will contain test notes, test cases, and test plans necessary for the project. This will allow me to keep practicing writing test cases, and writing test plans. To become better at those skills. 
 ***
 ### Where I am starting.
 * over 9 years of Manual Testing experience. 
@@ -16,11 +16,13 @@ This roadmap and progress are based on blogs, YouTube videos, and other roadmap 
 
 ### Where I'd like to be.
 * Quality Assurance Engineer / Full Stack Developer
+* Have a deeper understanding of development to improve my QA skills. 
 * Interactive Fiction Writer 
 * Retire as a published TTRPG author, and own a game store
 
 ### Extras that would be nice
-* Video game narrative or quest designer. 
+* QA Certifications
+* Developer Certifications
 
 ***
 ## Resources
@@ -51,13 +53,18 @@ The roadmap for 6 months to become a quality assurance engineer or front-end dev
 Ideal I'd like to pursue more development, project management, or interactive fiction-related progress. 
 
 ***
-## Events
-Game Jams
+## Goals
+October - Fluent enough in code to be considered at least an entry-level developer
+2025 - ISTQB Foundation Certification - Comptia Certification
+
 
 ***
 ## Progress
-Week 1 -
+Week 1 - 
 HTML & CSS Bootcamp 2024 Edition - Udemy Course - Status: In Progress
 - Exercise: Board Game Demonstration Exercise Page and ReadMe Added.
 - Exercise: Tabletop Event Registration Exercise Page and ReadMe Added.
 - Exercise: Board Game Event Page Exercise Page and ReadMe Added.
+Week 2 - 
+HTML & CSS Bootcamp 2024 Edition - Udemy Course - Status: In Progress
+- Exercise: Family Game Night Blog Post Exercise Page and ReadMe Added. 
