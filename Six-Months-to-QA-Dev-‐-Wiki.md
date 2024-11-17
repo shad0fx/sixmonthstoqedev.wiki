@@ -1,6 +1,6 @@
 Greetings adventurer... well sort of. 
 
-The goal of the 6 months to a developer is to progress from Manual Tester to QA Automation or Front-End Developer. 
+The goal of the 6 months to a developer is to progress from Manual Tester to SDET, Developer, or Technical Writer. 
 This roadmap and progress are based on blogs, YouTube videos, and other roadmap resources. 
 ***
 ### Design Update 
@@ -13,12 +13,12 @@ This roadmap and progress are based on blogs, YouTube videos, and other roadmap 
 * over 9 years of Manual Testing experience. 
 * I can understand code and how it works but I'm not fluent in it. 
 * I have surface-level automation experience. 
+* I have 1 published book (fiction/non fiction)
 
 ### Where I'd like to be.
 * Quality Assurance Engineer / Full Stack Developer
 * Have a deeper understanding of development to improve my QA skills. 
-* Interactive Fiction Writer 
-* Retire as a published TTRPG author, and own a game store
+* Being able to work anywhere. 
 
 ### Extras that would be nice
 * QA Certifications
@@ -35,7 +35,7 @@ This roadmap and progress are based on blogs, YouTube videos, and other roadmap 
 ## Roadmap
 The roadmap for 6 months to become a quality assurance engineer or front-end developer.
  
-*Based on videos and research online.* 
+*Based on blogs, videos, and research online.* 
 
 1. Weeks 1 - 2   HTML CSS
 2. Weeks 3 - 8   Javascript
@@ -54,17 +54,6 @@ Ideal I'd like to pursue more development, project management, or interactive fi
 
 ***
 ## Goals
-October - Fluent enough in code to be considered at least an entry-level developer
+June 2025 - Fluent enough in code to be considered at least an entry-level developer
+June 2025 - Game Jam - Javascript - 
 2025 - ISTQB Foundation Certification - Comptia Certification
-
-
-***
-## Progress
-Week 1 - 
-HTML & CSS Bootcamp 2024 Edition - Udemy Course - Status: In Progress
-- Exercise: Board Game Demonstration Exercise Page and ReadMe Added.
-- Exercise: Tabletop Event Registration Exercise Page and ReadMe Added.
-- Exercise: Board Game Event Page Exercise Page and ReadMe Added.
-Week 2 - 
-HTML & CSS Bootcamp 2024 Edition - Udemy Course - Status: In Progress
-- Exercise: Family Game Night Blog Post Exercise Page and ReadMe Added. 
