@@ -54,6 +54,6 @@ Ideal I'd like to pursue more development, project management, or interactive fi
 
 ***
 ## Goals
-June 2025 - Fluent enough in code to be considered at least an entry-level developer
-June 2025 - Game Jam - Javascript - 
-2025 - ISTQB Foundation Certification - Comptia Certification
+* June 2025 - Fluent enough in code to be considered at least an entry-level developer
+* June 2025 - Game Jam - Javascript - 
+* 2025 - ISTQB Foundation Certification - Comptia Certification
